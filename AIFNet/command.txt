@@ -1,0 +1,17 @@
+python test.py -d codedaperture -r 688 -c 1008 -gt 1 -p ./CodedApertureData/resized/beer_coke_inp.bmp -gtp ./CodedAperturaData/resized/beer_coke_deb.bmp
+
+python test.py -d codedaperture -r 688 -c 1008 -gt 0 -p ./CodedApertureData/resized/cups_board_inp.bmp
+
+python test.py -d codedaperture -r 688 -c 1008 -gt 0 -p ./CodedApertureData/resized/people_inp.bmp
+
+python test.py -d codedaperture -r 688 -c 1008 -gt 0 -p ./CodedApertureData/resized/sofa_inp.bmp
+
+python test.py -d codedaperture -r 688 -c 1008 -gt 0 -p ./CodedApertureData/resized/trees_inp.bmp
+
+python test.py -d codedaperture -r 688 -c 1008 -gt 0 -p ./coded_aperture_images/input_4076.png
+
+python test.py -d codedaperture -r 688 -c 1008 -gt 0 -p ./coded_aperture_images/input_4078.png
+
+python test.py -d codedaperture -r 688 -c 1008 -gt 0 -p ./coded_aperture_images/input_4089.png
+
+python test.py -d codedaperture -r 688 -c 1008 -gt 0 -p ./coded_aperture_images/input_9581.png
